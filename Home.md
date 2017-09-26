@@ -1,3 +1,1 @@
-Welcome to the navcontainerhelper wiki!
-
-# Functions
+# Welcome to the navcontainerhelper wiki!
